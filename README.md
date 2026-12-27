@@ -28,3 +28,11 @@
 
 >Ici ona le morceau de code client qui gerer la cote client, Il donnet le terminale a l'utilisateur et boucle jusqu'a l'utilisateur tappez la command exit sinon il continue est afficher la resultat de command taper
 
+## Test d'application
+
+<img width="524" height="164" alt="image" src="https://github.com/user-attachments/assets/3c4be464-0a3c-421f-8129-007ef8c04c2a" />
+
+<img width="479" height="198" alt="image" src="https://github.com/user-attachments/assets/2ad70483-b76e-4d2c-a275-c141bd45b10d" />
+
+
+
